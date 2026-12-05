@@ -1,0 +1,18 @@
+[project]
+name = "solana-token-safety-check"
+version = "0.1.0"
+description = "Read-only safety check for a Solana token: mint/freeze authority, transfer fee, LP locked %, top holders"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+token-safety = "token_safety.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["token_safety"]
