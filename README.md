@@ -2,6 +2,8 @@
 
 # solana-token-safety-check
 
+[![tests](https://github.com/lovgolf/solana-token-safety-check/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/solana-token-safety-check/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Paste a Solana token mint, get the basic safety facts in plain words:
 
 - **Mint authority**: can someone still print more tokens?
